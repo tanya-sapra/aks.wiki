@@ -1,6 +1,8 @@
 # Components of AKS Cluster
 
-The architecture consists of the following components.
+The architecture consists of the following components:-
+
+![](https://github.com/tanya-sapra/aks/blob/main/aks-components.png)
 
 ### Azure Kubernetes Service (AKS)
 AKS is a managed Kubernetes cluster hosted in the Azure cloud. When using AKS, Azure manages the Kubernetes API service, and you only need to manage the agent nodes.
