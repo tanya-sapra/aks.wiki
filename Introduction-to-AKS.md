@@ -1,0 +1,1 @@
+Azure Kubernetes Service is a managed container orchestration service based on the open-source Kubernetes system, which is available on the Microsoft Azure public cloud. AKS is designed for organizations that want to build scalable applications with Docker and Kubernetes while using the Azure architecture.
